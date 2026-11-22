@@ -298,6 +298,7 @@
 | [0771-jewels-and-stones](https://github.com/abhiCodes-source/Leetcode-solutions/tree/master/0771-jewels-and-stones) |
 | [1446-consecutive-characters](https://github.com/abhiCodes-source/Leetcode-solutions/tree/master/1446-consecutive-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/abhiCodes-source/Leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/abhiCodes-source/Leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/abhiCodes-source/Leetcode-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Sorting
 |  |
